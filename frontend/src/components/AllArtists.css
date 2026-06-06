@@ -1,0 +1,141 @@
+.all-artists-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1a1a2e 0%, #121212 30%);
+  color: white;
+  padding: 40px;
+}
+
+.btn-back-artists {
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 30px;
+  transition: all 0.3s;
+}
+
+.btn-back-artists:hover {
+  background: rgba(0, 0, 0, 0.9);
+  transform: scale(1.05);
+}
+
+.all-artists-header {
+  margin-bottom: 40px;
+}
+
+.all-artists-header h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.all-artists-header p {
+  color: #b3b3b3;
+  font-size: 1rem;
+}
+
+.all-artists-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 24px;
+}
+
+.artist-card-full {
+  background: #181818;
+  padding: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.artist-card-full:hover {
+  background: #282828;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.artist-img-circle {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 16px;
+  position: relative;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.artist-img-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.artist-img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+}
+
+.artist-hover-overlay {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  width: 40px;
+  height: 40px;
+  background: #1db954;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all 0.3s;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.artist-card-full:hover .artist-hover-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.artist-hover-overlay span {
+  font-size: 16px;
+  color: white;
+  margin-left: 2px;
+}
+
+.artist-card-name {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.artist-card-type {
+  font-size: 0.875rem;
+  color: #b3b3b3;
+}
+
+@media (max-width: 768px) {
+  .all-artists-container {
+    padding: 20px;
+  }
+
+  .all-artists-header h1 {
+    font-size: 2rem;
+  }
+
+  .all-artists-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 16px;
+  }
+}

@@ -1,0 +1,292 @@
+.artist-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #8e44ad 0%, #121212 30%);
+  color: white;
+  padding: 40px;
+}
+
+.btn-back-artist {
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 30px;
+  transition: all 0.3s;
+}
+
+.btn-back-artist:hover {
+  background: rgba(0, 0, 0, 0.9);
+  transform: scale(1.05);
+}
+
+.loading {
+  text-align: center;
+  padding: 100px;
+  font-size: 1.5rem;
+}
+
+.artist-hero {
+  display: flex;
+  gap: 40px;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  max-width: 1400px;
+  margin: 0 auto 40px;
+}
+
+.artist-image-large {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  flex-shrink: 0;
+}
+
+.artist-image-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.artist-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-size: 100px;
+}
+
+.artist-info-section {
+  flex: 1;
+}
+
+.verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1db954;
+}
+
+.artist-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1;
+}
+
+.artist-stats {
+  font-size: 1rem;
+  color: #b3b3b3;
+}
+
+.artist-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.artist-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.btn-play-all {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #1db954;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.btn-play-all:hover {
+  transform: scale(1.06);
+  background: #1ed760;
+}
+
+.btn-follow {
+  padding: 12px 32px;
+  border-radius: 24px;
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-follow:hover {
+  transform: scale(1.05);
+  border-color: #1db954;
+  color: #1db954;
+}
+
+.btn-more {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-more:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.popular-tracks {
+  margin-bottom: 60px;
+}
+
+.popular-tracks h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.tracks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.track-item {
+  display: grid;
+  grid-template-columns: 40px 60px 1fr 200px 80px;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.track-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.track-number {
+  text-align: center;
+  color: #b3b3b3;
+  font-size: 1rem;
+}
+
+.track-cover {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.track-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.track-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.track-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+}
+
+.track-artist {
+  font-size: 0.875rem;
+  color: #b3b3b3;
+}
+
+.track-album {
+  color: #b3b3b3;
+  font-size: 0.875rem;
+}
+
+.track-duration {
+  color: #b3b3b3;
+  font-size: 0.875rem;
+  text-align: right;
+}
+
+.no-songs {
+  text-align: center;
+  padding: 60px 20px;
+  color: #b3b3b3;
+}
+
+.no-songs p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn-browse {
+  background: #1db954;
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-browse:hover {
+  background: #1ed760;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .artist-container {
+    padding: 20px;
+  }
+
+  .artist-hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .artist-image-large {
+    width: 200px;
+    height: 200px;
+  }
+
+  .artist-name {
+    font-size: 3rem;
+  }
+
+  .track-item {
+    grid-template-columns: 30px 48px 1fr 60px;
+    gap: 12px;
+  }
+
+  .track-album {
+    display: none;
+  }
+}

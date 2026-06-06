@@ -1,0 +1,133 @@
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1db954 0%, #191414 100%);
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 450px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 1;
+}
+
+.logo h1 {
+  text-align: center;
+  color: #1db954;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.auth-box h2 {
+  text-align: center;
+  color: #191414;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd !important;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #fff !important;
+  color: #000 !important;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #000 !important;
+  background: #fff !important;
+  color: #000 !important;
+}
+
+.form-group input::placeholder {
+  color: #aaa !important;
+}
+
+/* Override browser autofill color */
+.form-group input:-webkit-autofill,
+.form-group input:-webkit-autofill:hover,
+.form-group input:-webkit-autofill:focus,
+.form-group input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0px 1000px #fff inset !important;
+  -webkit-text-fill-color: #000 !important;
+  border: 2px solid #ddd !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  background: #1db954;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.btn-primary:hover {
+  background: #1ed760;
+}
+
+.error-message {
+  color: #e74c3c;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.success-message {
+  color: #1db954;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  background: rgba(29, 185, 84, 0.1);
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(29, 185, 84, 0.3);
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #666;
+}
+
+.auth-footer a {
+  color: #1db954;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}

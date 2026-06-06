@@ -1,0 +1,307 @@
+.mood-playlist-container {
+  min-height: 100vh;
+  background: #121212;
+  color: white;
+}
+
+.mood-hero {
+  position: relative;
+  padding: 60px 40px 40px;
+}
+
+.btn-back-mood {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.btn-back-mood:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+.mood-hero-content {
+  display: flex;
+  align-items: flex-end;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.mood-hero-emoji {
+  font-size: 100px;
+  line-height: 1;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.3));
+}
+
+.mood-type-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.mood-hero-title {
+  font-size: 4rem;
+  font-weight: 900;
+  margin: 0 0 10px;
+  line-height: 1;
+}
+
+.mood-hero-count {
+  font-size: 1rem;
+  opacity: 0.85;
+}
+
+.mood-songs-section {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mood-loading {
+  text-align: center;
+  padding: 60px;
+  color: #b3b3b3;
+  font-size: 1.2rem;
+}
+
+.mood-empty {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.mood-empty-emoji {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.mood-empty h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.mood-empty p {
+  color: #b3b3b3;
+  margin-bottom: 30px;
+}
+
+.btn-go-manage {
+  background: white;
+  color: black;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-go-manage:hover {
+  transform: scale(1.05);
+}
+
+.mood-tracks-header {
+  display: grid;
+  grid-template-columns: 40px 1fr 180px 180px 70px;
+  gap: 16px;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  color: #b3b3b3;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.mood-track-row {
+  display: grid;
+  grid-template-columns: 40px 1fr 180px 180px 70px;
+  gap: 16px;
+  align-items: center;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.mood-track-row:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.col-num {
+  color: #b3b3b3;
+  text-align: center;
+  font-size: 14px;
+}
+
+.col-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mood-track-cover {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #282828;
+  flex-shrink: 0;
+}
+
+.mood-track-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.col-artist,
+.col-album,
+.col-dur {
+  color: #b3b3b3;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Add songs section */
+.mood-add-section {
+  margin: 30px 0 20px;
+}
+
+.btn-add-to-mood {
+  background: white;
+  color: black;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-add-to-mood:hover {
+  transform: scale(1.05);
+}
+
+.mood-add-panel {
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 10px;
+}
+
+.mood-add-panel h3 {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #b3b3b3;
+}
+
+.mood-add-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.mood-add-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.mood-add-item:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.mood-add-cover {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #282828;
+  flex-shrink: 0;
+}
+
+.mood-add-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mood-add-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.mood-add-title {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mood-add-artist {
+  font-size: 12px;
+  color: #b3b3b3;
+}
+
+.btn-add-song-mood {
+  background: #1db954;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.btn-add-song-mood:hover:not(:disabled) {
+  background: #1ed760;
+}
+
+.btn-add-song-mood:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-remove-mood {
+  background: transparent;
+  border: none;
+  color: #b3b3b3;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: color 0.2s;
+}
+
+.btn-remove-mood:hover {
+  color: #ff4444;
+}
